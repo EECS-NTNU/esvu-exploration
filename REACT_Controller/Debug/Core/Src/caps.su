@@ -1,0 +1,8 @@
+../Core/Src/caps.c:148:6:IS_B5_SET_EN	16	static
+../Core/Src/caps.c:156:6:IS_B5_RESET_EN	16	static
+../Core/Src/caps.c:164:6:initCapBank	16	static
+../Core/Src/caps.c:182:6:setCapBankState	16	static
+../Core/Src/caps.c:252:9:expandCapBank3State	16	static
+../Core/Src/caps.c:271:9:contractCapBank3State	16	static
+../Core/Src/caps.c:286:6:set_bypass_expand	32	static
+../Core/Src/caps.c:298:6:set_bypass_contract	32	static

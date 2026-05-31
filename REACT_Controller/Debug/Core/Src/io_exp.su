@@ -1,0 +1,7 @@
+../Core/Src/io_exp.c:9:6:io_exp_init	24	static
+../Core/Src/io_exp.c:19:6:io_exp_port_0_set_bits	40	static
+../Core/Src/io_exp.c:34:8:io_exp_port_0_clear_bits	40	static
+../Core/Src/io_exp.c:49:6:io_exp_port_1_set_bits	40	static
+../Core/Src/io_exp.c:64:6:io_exp_port_1_clear_bits	40	static
+../Core/Src/io_exp.c:80:6:io_exp_port_0_change_bits	40	static
+../Core/Src/io_exp.c:96:6:io_exp_port_1_change_bits	40	static
